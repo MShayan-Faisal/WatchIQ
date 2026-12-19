@@ -1,0 +1,13 @@
+All files and their working 
+Background.jsx:
+ handles the css only means it sets the positions and adjust the things on the page while it is getting the things from moodTheme.js in hooks folder
+MoveCard.jsx:
+ makes the movie card when fetch out the movie makes the card like img release data, and other info
+moodTheme.js:
+ has the all symbols for the themes as bg and uses the different symbols for different moods
+question.js:
+ has all the questions and statements according to the mood
+useMovies.js:
+ fetch out the movie from tmdb and use the pagination to adjust the pages of it 
+useTypewriter.js:
+ makes the slicing of the words so it appears one by one looks like the good animation

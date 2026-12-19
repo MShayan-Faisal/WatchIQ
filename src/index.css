@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-float: float 3s ease-in-out infinite;
+  --animate-blink: blink 4s infinite;
+  --animate-talk: talk 0.25s ease-in-out infinite;
+  --animate-glow: glow 1.5s ease-in-out infinite;
+  --animate-pop: pop 0.4s ease-out both;
+  --animate-wave: wave 1.2s ease-in-out infinite;
+  --animate-drift: drift 14s ease-in-out infinite;
+  --animate-drift-slow: drift 22s ease-in-out infinite reverse;
+  --animate-rise: rise 15s linear infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+  }
+  @keyframes blink {
+    0%, 92%, 100% { transform: scaleY(1); }
+    96% { transform: scaleY(0.1); }
+  }
+  @keyframes talk {
+    0%, 100% { transform: scaleY(0.4); }
+    50% { transform: scaleY(1); }
+  }
+  @keyframes glow {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+  }
+  @keyframes pop {
+    from { opacity: 0; transform: translateY(12px) scale(0.95); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes wave {
+    0%, 100% { transform: rotate(-8deg); }
+    50% { transform: rotate(12deg); }
+  }
+  @keyframes drift {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(60px, 40px) scale(1.15); }
+  }
+  @keyframes rise {
+    0% { transform: translateY(20px); opacity: 0; }
+    10% { opacity: 0.7; }
+    90% { opacity: 0.7; }
+    100% { transform: translateY(-110vh); opacity: 0; }
+  }
+}
+
+body {
+  margin: 0;
+  background-color: #020617;
+  color: white;
+  font-family: system-ui, sans-serif;
+}
